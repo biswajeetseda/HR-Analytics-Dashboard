@@ -188,7 +188,7 @@ HR-Analytics-Dashboard/
 
 ## 👤 Author
 
-**Biswajeet Sahu**  
+**Biswajeet Seda**  
 Aspiring HR Analytics & Data Analytics Professional  
 MBA (Human Resources & Marketing) | Utkal University, Bhubaneswar
 
